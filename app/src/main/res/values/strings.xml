@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TermuxClone</string>
+    <string name="hint_command">Type a command…</string>
+    <string name="run">RUN</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_restart">Restart session</string>
+</resources>
