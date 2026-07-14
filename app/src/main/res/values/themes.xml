@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TermuxClone" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/term_accent</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="android:statusBarColor">@color/term_surface</item>
+        <item name="android:navigationBarColor">@color/term_background</item>
+        <item name="android:windowBackground">@color/term_background</item>
+    </style>
+</resources>
